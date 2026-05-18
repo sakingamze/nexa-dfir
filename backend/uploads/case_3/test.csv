@@ -1,0 +1,11 @@
+filename,path,extension,size
+script.ps1,C:\Users\Gigi\AppData\Temp\script.ps1,ps1,9000
+temp.exe,C:\Users\Gigi\AppData\Temp\temp.exe,exe,150000
+hidden.ps1,C:\Users\Gigi\AppData\Roaming\hidden.ps1,ps1,7000
+invoice.exe,C:\Users\Public\Downloads\invoice.exe,exe,245000
+update.bat,C:\Windows\Temp\update.bat,bat,5000
+photo.jpg,C:\Users\Gigi\Pictures\photo.jpg,jpg,2000
+notes.txt,C:\Users\Gigi\Documents\notes.txt,txt,1000
+data.csv,C:\Users\Gigi\Downloads\data.csv,csv,3000
+backup.zip,C:\Users\Gigi\Desktop\backup.zip,zip,50000
+config.ini,C:\Users\Gigi\AppData\config.ini,ini,800

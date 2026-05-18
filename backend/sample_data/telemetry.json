@@ -1,0 +1,23 @@
+[
+  {
+    "timestamp": "2026-04-30 10:01",
+    "event": "process_start",
+    "process": "powershell.exe",
+    "command": "script.ps1",
+    "path": "C:\\Users\\Gigi\\AppData\\Temp\\script.ps1"
+  },
+  {
+    "timestamp": "2026-04-30 10:03",
+    "event": "network_connection",
+    "process": "temp.exe",
+    "command": "temp.exe",
+    "path": "C:\\Users\\Gigi\\AppData\\Temp\\temp.exe"
+  },
+  {
+    "timestamp": "2026-04-30 10:10",
+    "event": "file_open",
+    "process": "explorer.exe",
+    "command": "photo.jpg",
+    "path": "C:\\Users\\Gigi\\Pictures\\photo.jpg"
+  }
+]

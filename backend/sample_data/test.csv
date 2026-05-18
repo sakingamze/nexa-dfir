@@ -1,0 +1,16 @@
+filename,path,extension,size
+invoice.exe,C:\Users\Public\Downloads\invoice.exe,exe,245000
+photo.jpg,C:\Users\Gigi\Pictures\photo.jpg,jpg,120000
+script.ps1,C:\Users\Gigi\AppData\Temp\script.ps1,ps1,9000
+report.pdf,C:\Users\Gigi\Documents\report.pdf,pdf,80000
+music.mp3,C:\Users\Gigi\Music\song.mp3,mp3,5000000
+video.mp4,C:\Users\Gigi\Videos\video.mp4,mp4,20000000
+temp.exe,C:\Users\Gigi\AppData\Temp\temp.exe,exe,150000
+update.bat,C:\Windows\Temp\update.bat,bat,5000
+archive.zip,C:\Users\Gigi\Downloads\archive.zip,zip,300000
+data.csv,C:\Users\Gigi\Desktop\data.csv,csv,20000
+system.dll,C:\Windows\System32\system.dll,dll,400000
+notes.txt,C:\Users\Gigi\Documents\notes.txt,txt,3000
+hidden.ps1,C:\Users\Gigi\AppData\Roaming\hidden.ps1,ps1,7000
+image.png,C:\Users\Gigi\Pictures\image.png,png,110000
+backup.bak,C:\Backup\backup.bak,bak,900000
